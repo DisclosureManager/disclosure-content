@@ -1,7 +1,16 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-11-21T11:18:34Z",
+  "generated_at": "2026-11-22T16:21:45Z",
   "items": [
+    {
+      "id": "newsnation-ufo-dfe361e1336f",
+      "title": "Ross Coulthart Q&A: Trump could reveal the truth about UFOs",
+      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/ross-coulthart-qa-trump-could-reveal-the-truth-about-ufos/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-11-22T16:00:00Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-44e121b2829e",
       "title": "Latest UFO file drop is for the birds, scientist Avi Loeb says",
@@ -198,15 +207,6 @@
       "source": "NewsNation",
       "source_kind": "press",
       "published_at": "2026-10-28T21:19:43Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-bf3899464056",
-      "title": "Wisconsin farmer's 13-year hunt for the 'Beast of Bray Road' | Unreported",
-      "url": "https://www.newsnationnow.com/podcasts-newsnation/unreported/wisconsin-farmers-13-year-hunt-for-the-beast-of-bray-road-unreported/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-10-28T21:00:00Z",
       "lang": "en"
     },
     {
