@@ -1,7 +1,16 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-11-24T02:16:56Z",
+  "generated_at": "2026-11-24T23:04:02Z",
   "items": [
+    {
+      "id": "newsnation-ufo-90a921463159",
+      "title": "Former Air Force member describes missing time and a UFO encounter | Reality Check with Ross Coulthart",
+      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/former-air-force-member-describes-missing-time-and-a-ufo-encounter-reality-check-with-ross-coulthart/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-11-24T22:00:00Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-dfe361e1336f",
       "title": "Ross Coulthart Q&A: Trump could reveal the truth about UFOs",
@@ -201,15 +210,6 @@
       "lang": "en"
     },
     {
-      "id": "newsnation-ufo-52e1baf4dfba",
-      "title": "Is a rumored werewolf in Wisconsin connected to UFOs?",
-      "url": "https://www.newsnationnow.com/podcasts-newsnation/unreported/werewolf-wisconsin-ufos/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-10-28T21:19:43Z",
-      "lang": "en"
-    },
-    {
       "id": "war-releases-193f5fe959d6",
       "title": "Department of War Publishes Seventh Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
       "url": "https://www.war.gov/News/Releases/Release/Article/4632058/department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena/",
@@ -252,15 +252,6 @@
       "source": "Space.com",
       "source_kind": "press",
       "published_at": "2026-10-05T10:00:00Z",
-      "lang": "en"
-    },
-    {
-      "id": "black-vault-2ee13ab2e13c",
-      "title": "Behind AARO’s Private UAP Workshop: New Records Detail Participants, Foreign Outreach and Future Plans",
-      "url": "https://www.theblackvault.com/documentarchive/behind-aaros-private-uap-workshop-new-records-detail-participants-foreign-outreach-and-future-plans/?utm_source=rss&utm_medium=rss&utm_campaign=behind-aaros-private-uap-workshop-new-records-detail-participants-foreign-outreach-and-future-plans",
-      "source": "The Black Vault",
-      "source_kind": "press",
-      "published_at": "2026-09-25T12:48:49Z",
       "lang": "en"
     }
   ]
