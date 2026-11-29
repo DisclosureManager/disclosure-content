@@ -1,7 +1,16 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-11-24T23:04:02Z",
+  "generated_at": "2026-11-29T19:23:26Z",
   "items": [
+    {
+      "id": "newsnation-ufo-e6be182ad057",
+      "title": "Scientist investigating UFO contact says 'Something is happening' | Reality Check with Ross Coulthart",
+      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/scientist-investigating-ufo-contact-says-something-is-happening-reality-check-with-ross-coulthart/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-11-29T13:00:00Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-90a921463159",
       "title": "Former Air Force member describes missing time and a UFO encounter | Reality Check with Ross Coulthart",
@@ -189,15 +198,6 @@
       "source": "NewsNation",
       "source_kind": "press",
       "published_at": "2026-11-03T22:42:23Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-e1a11d28213e",
-      "title": "Ross Coulthart Q&A: Skinwalker werewolves, secret deals and why UFO proof is hidden | Reality Check",
-      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/ross-coulthart-qa-skinwalker-werewolves-secret-deals-and-why-ufo-proof-is-hidden-reality-check/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-01T13:00:00Z",
       "lang": "en"
     },
     {
