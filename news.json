@@ -1,7 +1,16 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-11-29T19:23:26Z",
+  "generated_at": "2026-11-30T01:59:41Z",
   "items": [
+    {
+      "id": "newsnation-ufo-d358e465a16e",
+      "title": "A 'golden orb' interaction? Scientist details somatic experience of seeing object",
+      "url": "https://www.newsnationnow.com/space/ufo/golden-orb-interaction-scientist-somatic-experience/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-11-30T01:16:06Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-e6be182ad057",
       "title": "Scientist investigating UFO contact says 'Something is happening' | Reality Check with Ross Coulthart",
@@ -189,15 +198,6 @@
       "source": "NewsNation",
       "source_kind": "press",
       "published_at": "2026-11-04T21:03:04Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-accbc0e0e4e6",
-      "title": "Inside the Pentagon's Anomaly Office | Reality Check",
-      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/inside-the-pentagons-anomaly-office-reality-check/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-03T22:42:23Z",
       "lang": "en"
     },
     {
