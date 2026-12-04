@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-03T19:37:48Z",
+  "generated_at": "2026-12-04T10:19:14Z",
   "items": [
     {
       "id": "newsnation-ufo-9c73aa7e4647",
@@ -252,15 +252,6 @@
       "source": "The Black Vault",
       "source_kind": "press",
       "published_at": "2026-10-14T12:20:59Z",
-      "lang": "en"
-    },
-    {
-      "id": "space-com-ufos-20cc981d097a",
-      "title": "NASA chief Jared Isaacman wants to stay 'open-minded' about UFOs: 'If it's aliens, I think NASA should have a seat at the table'",
-      "url": "https://www.space.com/space-exploration/search-for-life/nasa-chief-jared-isaacman-wants-to-stay-open-minded-about-ufos-if-its-aliens-i-think-nasa-should-have-a-seat-at-the-table",
-      "source": "Space.com",
-      "source_kind": "press",
-      "published_at": "2026-10-05T10:00:00Z",
       "lang": "en"
     }
   ]
