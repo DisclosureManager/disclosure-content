@@ -1,7 +1,16 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-06T20:40:31Z",
+  "generated_at": "2026-12-09T01:55:32Z",
   "items": [
+    {
+      "id": "newsnation-ufo-a006e521c4ae",
+      "title": "UFO mystery may be bigger than aliens, Ross Coulthart says | Reality Check",
+      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/ufo-mystery-may-be-bigger-than-aliens-ross-coulthart-says-reality-check/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-12-08T22:00:00Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-8b273358ac47",
       "title": "Anthony Scaramucci's attempt at UFO 'disclosure day' went down in flames",
@@ -201,30 +210,12 @@
       "lang": "en"
     },
     {
-      "id": "newsnation-ufo-fe6307ead35f",
-      "title": "Tentacled UFO over Alaska? Experts have explanation for bizarre video",
-      "url": "https://www.newsnationnow.com/space/ufo/tentacled-ufo-alaska/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-12T05:58:20Z",
-      "lang": "en"
-    },
-    {
       "id": "sol-foundation-25e55f750ead",
       "title": "The Sol Foundation Awarded $100,000 Prize from the Institute of Noetic Sciences for Research on UAP and Consciousness",
       "url": "https://thesolfoundation.org/the-sol-foundation-awarded-100000-prize-from-the-institute-of-noetic-sciences-for-research-on-uap-and-consciousness/",
       "source": "Sol Foundation",
       "source_kind": "advocacy",
       "published_at": "2026-10-29T19:40:30Z",
-      "lang": "en"
-    },
-    {
-      "id": "war-releases-193f5fe959d6",
-      "title": "Department of War Publishes Seventh Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
-      "url": "https://www.war.gov/News/Releases/Release/Article/4632058/department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena/",
-      "source": "U.S. Department of War",
-      "source_kind": "official",
-      "published_at": "2026-10-23T12:00:02Z",
       "lang": "en"
     },
     {
