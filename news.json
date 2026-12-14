@@ -1,7 +1,25 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-12T22:24:40Z",
+  "generated_at": "2026-12-14T01:59:20Z",
   "items": [
+    {
+      "id": "newsnation-ufo-a9667d5ed3fb",
+      "title": "Avi Loeb says bits of a planet from another star system may be sitting in a lab",
+      "url": "https://www.newsnationnow.com/prime/avi-loeb-planet-another-star-system-lab/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-12-13T17:58:55Z",
+      "lang": "en"
+    },
+    {
+      "id": "newsnation-ufo-32d9bf5fe7a8",
+      "title": "Jack Barber's bombshell UFO claims: Biological materials that levitate? | Reality Check",
+      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/jack-barbers-bombshell-ufo-claims-biological-materials-that-levitate-reality-check/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-12-13T13:00:00Z",
+      "lang": "en"
+    },
     {
       "id": "black-vault-6041faf4afb5",
       "title": "Newly Released Audio Revisits the Air Force’s Historic 1952 UFO Press Conference",
@@ -201,30 +219,12 @@
       "lang": "en"
     },
     {
-      "id": "newsnation-ufo-01ad40f62a13",
-      "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
-      "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/the-ufo-summoning-experiment-what-ross-coulthart-witnessed-in-australia-reality-check/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-17T22:00:00Z",
-      "lang": "en"
-    },
-    {
       "id": "space-com-ufos-2b68a10898e4",
       "title": "Could there be an ancient alien satellite in Earth's orbit? How the 'Black Knight' conspiracy theory has survived for over 100 years",
       "url": "https://www.space.com/space-exploration/satellites/could-there-be-an-ancient-alien-satellite-in-earths-orbit-how-the-black-knight-conspiracy-theory-has-survived-for-over-100-years",
       "source": "Space.com",
       "source_kind": "press",
       "published_at": "2026-11-16T16:00:00Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-46b7986c4f04",
-      "title": "Ross Coulthart wants closer look at Alaska 'jellyfish' UFO before final verdict",
-      "url": "https://www.newsnationnow.com/space/ufo/alaska-jellyfish-ufo-ross-coulthart/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-16T10:11:23Z",
       "lang": "en"
     },
     {
@@ -252,15 +252,6 @@
       "source": "The Debrief",
       "source_kind": "press",
       "published_at": "2026-10-15T15:45:13Z",
-      "lang": "en"
-    },
-    {
-      "id": "black-vault-4a7b9810ecd8",
-      "title": "Larry W. Bryant and the CIA: UFO Investigations, FOIA Disputes, and Government Correspondence",
-      "url": "https://www.theblackvault.com/documentarchive/larry-w-bryant-and-the-cia-ufo-investigations-foia-disputes-and-government-correspondence/?utm_source=rss&utm_medium=rss&utm_campaign=larry-w-bryant-and-the-cia-ufo-investigations-foia-disputes-and-government-correspondence",
-      "source": "The Black Vault",
-      "source_kind": "press",
-      "published_at": "2026-10-14T12:20:59Z",
       "lang": "en"
     }
   ]
