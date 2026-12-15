@@ -1,7 +1,25 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-14T17:37:58Z",
+  "generated_at": "2026-12-15T14:06:04Z",
   "items": [
+    {
+      "id": "scu-7f8f56f6ae1f",
+      "title": "Statement from the Scientific Coalition for UAP Studies Regarding the Congressional Investigation into Alleged UAP-Related Materials",
+      "url": "https://www.explorescu.org/post/statement-from-the-scientific-coalition-for-uap-studies-regarding-the-congressional-investigation-in",
+      "source": "Scientific Coalition for UAP Studies",
+      "source_kind": "advocacy",
+      "published_at": "2026-12-15T13:57:39Z",
+      "lang": "en"
+    },
+    {
+      "id": "newsnation-ufo-f0b656237879",
+      "title": "Fragments found from meteor may open door for UAP research: Loeb",
+      "url": "https://www.newsnationnow.com/space/material-planet-uap-research-avi-loeb/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-12-15T05:21:24Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-a9667d5ed3fb",
       "title": "Avi Loeb says bits of a planet from another star system may be sitting in a lab",
@@ -207,15 +225,6 @@
       "source": "U.S. Department of War",
       "source_kind": "official",
       "published_at": "2026-11-20T13:00:08Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-1b4992ceaeb7",
-      "title": "This Australian desert has become an alleged hotspot for summoning UFOs",
-      "url": "https://www.newsnationnow.com/space/ufo/australian-desert-alleged-hotspot-ufos-ross-coulthart/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-18T00:33:29Z",
       "lang": "en"
     },
     {

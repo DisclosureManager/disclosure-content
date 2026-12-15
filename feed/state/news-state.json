@@ -1,19 +1,25 @@
 {
   "war-releases": {},
   "house-oversight": {
-    "etag": "\"899f966fa4b2b3dc61e4f2ada5d16ed6\"",
-    "last_modified": "Wed, 09 Dec 2026 20:26:15 GMT"
+    "etag": "\"b45b2527bff77933b32e85654fb6d7ab\"",
+    "last_modified": "Mon, 14 Dec 2026 20:52:27 GMT"
   },
   "house-armed-services": {},
-  "senate-intelligence": {},
-  "house-intelligence": {},
+  "senate-intelligence": {
+    "etag": "\"f5624fbafe5c3316eceb8dab4990b252-gzip\"",
+    "last_modified": "Mon, 14 Dec 2026 17:31:12 GMT"
+  },
+  "house-intelligence": {
+    "etag": "\"04854db2056230ba2178a83b5fff8e96\"",
+    "last_modified": "Thu, 10 Dec 2026 22:20:47 GMT"
+  },
   "gao-reports": {
-    "etag": "\"1797262796\"",
-    "last_modified": "Mon, 14 Dec 2026 15:39:56 GMT"
+    "etag": "\"1797341529\"",
+    "last_modified": "Tue, 15 Dec 2026 13:32:09 GMT"
   },
   "newsnation-ufo": {
-    "etag": "\"26a1bf5c139bb4e8deeac6a7f188d2b7\"",
-    "last_modified": "Mon, 14 Dec 2026 17:24:29 GMT"
+    "etag": "\"df9df9ab3035498782942bed91e37d6e\"",
+    "last_modified": "Tue, 15 Dec 2026 13:06:21 GMT"
   },
   "space-com-ufos": {},
   "the-debrief": {
@@ -21,7 +27,7 @@
   },
   "black-vault": {},
   "scu": {
-    "last_modified": "Wed, 09 Dec 2026 18:23:22 GMT"
+    "last_modified": "Tue, 15 Dec 2026 14:06:07 GMT"
   },
   "sol-foundation": {
     "etag": "W/\"fb03297d4655ceaa346cc94963dd2684\"",
