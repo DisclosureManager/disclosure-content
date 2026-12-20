@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-20T13:29:41Z",
+  "generated_at": "2026-12-20T18:33:31Z",
   "items": [
     {
       "id": "newsnation-ufo-98badc354ec6",
@@ -21,21 +21,21 @@
       "lang": "en"
     },
     {
+      "id": "scu-7f8f56f6ae1f",
+      "title": "Statement from the Scientific Coalition for UAP Studies Regarding the Congressional Investigation into Alleged UAP-Related Materials",
+      "url": "https://www.explorescu.org/post/statement-from-the-scientific-coalition-for-uap-studies-regarding-the-congressional-investigation-in",
+      "source": "Scientific Coalition for UAP Studies",
+      "source_kind": "advocacy",
+      "published_at": "2026-12-15T23:22:41Z",
+      "lang": "en"
+    },
+    {
       "id": "newsnation-ufo-9858dc394ecd",
       "title": "Have UFOs been monitoring America's nuclear weapons for 80 years? | Reality Check",
       "url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/have-ufos-been-monitoring-americas-nuclear-weapons-for-80-years-reality-check/",
       "source": "NewsNation",
       "source_kind": "press",
       "published_at": "2026-12-15T22:00:00Z",
-      "lang": "en"
-    },
-    {
-      "id": "scu-7f8f56f6ae1f",
-      "title": "Statement from the Scientific Coalition for UAP Studies Regarding the Congressional Investigation into Alleged UAP-Related Materials",
-      "url": "https://www.explorescu.org/post/statement-from-the-scientific-coalition-for-uap-studies-regarding-the-congressional-investigation-in",
-      "source": "Scientific Coalition for UAP Studies",
-      "source_kind": "advocacy",
-      "published_at": "2026-12-15T13:57:39Z",
       "lang": "en"
     },
     {
