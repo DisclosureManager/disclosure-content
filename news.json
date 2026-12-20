@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-17T00:16:46Z",
+  "generated_at": "2026-12-20T01:09:03Z",
   "items": [
     {
       "id": "black-vault-6a95c80bc199",
@@ -189,33 +189,6 @@
       "source": "NewsNation",
       "source_kind": "press",
       "published_at": "2026-11-22T16:00:00Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-44e121b2829e",
-      "title": "Latest UFO file drop is for the birds, scientist Avi Loeb says",
-      "url": "https://www.newsnationnow.com/space/ufo/ufo-videos-likely-birds-avi-loeb/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-21T05:38:47Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-34b6dd30fefd",
-      "title": "UFO files: Mysterious ‘implants’ removed from UAP witness",
-      "url": "https://www.newsnationnow.com/politics/ufo-files-alien-implants/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-21T03:22:12Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-a759f834d396",
-      "title": "UFO files: Mystery surrounding Skinwalker Ranch persists, author says",
-      "url": "https://www.newsnationnow.com/politics/skinwalker-ranch-mystery-ufo-files/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-11-21T01:13:46Z",
       "lang": "en"
     },
     {
