@@ -1,7 +1,16 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-24T06:19:22Z",
+  "generated_at": "2026-12-27T15:25:24Z",
   "items": [
+    {
+      "id": "newsnation-ufo-9401caf3c72e",
+      "title": "Harvard team finds possible interstellar material; what's next?",
+      "url": "https://www.newsnationnow.com/space/ufo/harvard-interstellar-material-whats-next/",
+      "source": "NewsNation",
+      "source_kind": "press",
+      "published_at": "2026-12-27T08:00:00Z",
+      "lang": "en"
+    },
     {
       "id": "newsnation-ufo-98badc354ec6",
       "title": "Will 2027 be the year of UFO disclosure? Ross Coulthart weighs in | Reality Check",
