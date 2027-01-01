@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-31T21:55:04Z",
+  "generated_at": "2027-01-01T02:49:36Z",
   "items": [
     {
       "id": "newsnation-ufo-11ff2c201f92",
@@ -162,24 +162,6 @@
       "source": "NewsNation",
       "source_kind": "press",
       "published_at": "2026-12-06T13:00:00Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-9c73aa7e4647",
-      "title": "UAP materials that challenge biology? Congress wants answers",
-      "url": "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-12-03T01:05:25Z",
-      "lang": "en"
-    },
-    {
-      "id": "newsnation-ufo-989491316ebf",
-      "title": "Did aliens create humans? Ancient texts may hold clues | Unreported",
-      "url": "https://www.newsnationnow.com/podcasts-newsnation/unreported/did-aliens-create-humans-ancient-texts-may-hold-clues-unreported/",
-      "source": "NewsNation",
-      "source_kind": "press",
-      "published_at": "2026-12-02T17:00:00Z",
       "lang": "en"
     },
     {
